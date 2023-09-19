@@ -26,7 +26,11 @@ The pipeline works from raw sequence data (generally stored as **.fastq.gz**) th
    + gene tree estimation ([`RAxML`](https://cme.h-its.org/exelixis/web/software/raxml/) or [`IQTREE`](http://www.iqtree.org/))
    + species tree estimation ([`ASTRAL`](https://github.com/chaoszhang/ASTER)).  
 
+&nbsp; 
+
 ---
+
+&nbsp;
 
 ## Detailed Summary
 
