@@ -1,3 +1,33 @@
+## Abbreviated Summary
+
+<!-- TODO ausarg: Fill in short bullet-pointed list of the default steps in the pipeline
+
+1. Read QC ([`FastQC`](https://www.bioinformatics.babraham.ac.uk/projects/fastqc/))
+2. Present QC for raw reads ([`MultiQC`](http://multiqc.info/))
+-->
+
+The pipeline works from raw sequence data (generally stored as **.fastq.gz**) through to a first-pass species tree. Each step produces a number of output files and directories which can be returned to by either the user or the pipeline. Below are the general steps with associated tools indicated (in brackets). 
+1. *Read Cleaning*: 
+   + FWD/REV read concatenation (`bash`)
+   + deduplication ([`BBMap`](https://jgi.doe.gov/data-and-tools/software-tools/bbtools/bb-tools-user-guide/bbmap-guide/))
+   + adapter/barcode removal ([`Trimmomatic`](https://github.com/usadellab/Trimmomatic))
+   + pairing ([`PEAR`](https://cme.h-its.org/exelixis/web/software/pear/doc.html))
+   + *optional* filtering ([`BBMap`](https://jgi.doe.gov/data-and-tools/software-tools/bbtools/bb-tools-user-guide/bbmap-guide/))
+2. *Assembly*: 
+   + read assembly to contigs ([`Trinity`](https://github.com/trinityrnaseq/trinityrnaseq/wiki))
+3. *Isolating Targets*: 
+   + reciprocal match contigs to targets ([`blat`](https://genome.ucsc.edu/cgi-bin/hgBlat))
+   + make pseudo-reference genomes (`python`)
+4. *Alignment*: 
+   + sequence gathering (`bash`)
+   + alignment ([`mafft`](https://mafft.cbrc.jp/alignment/software/))
+   + *optional* trimming ([`Gblocks`](https://home.cc.umanitoba.ca/~psgendb/doc/Castresana/Gblocks_documentation.html))
+5. *Tree Building*: 
+   + gene tree estimation ([`RAxML`](https://cme.h-its.org/exelixis/web/software/raxml/) or [`IQTREE`](http://www.iqtree.org/))
+   + species tree estimation ([`ASTRAL`](https://github.com/chaoszhang/ASTER)).  
+
+---
+
 ## Detailed Summary
 
 For users interested in a more detailed summary of the pipeline, the steps are as follows:  
