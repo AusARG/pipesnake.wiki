@@ -1,4 +1,4 @@
-`pipesnake` is implemented in Nextflow by [Ziad Al-Bkhetan](https://scholar.google.com.au/citations?user=kEeumloAAAAJ&hl=en&oi=ao) utisiling an initial version written in Python by [Sonal Singhal](https://scholar.google.com.au/citations?user=hGRmhQkAAAAJ&hl=en&oi=ao) and augmented by [Ian Brennan](https://scholar.google.com.au/citations?user=_xql0O0AAAAJ&hl=en&oi=ao).  
+`pipesnake` is implemented in Nextflow by [Ziad Al-Bkhetan](https://scholar.google.com.au/citations?user=kEeumloAAAAJ&hl=en&oi=ao) utilising an initial version written in Python by [Sonal Singhal](https://scholar.google.com.au/citations?user=hGRmhQkAAAAJ&hl=en&oi=ao) and augmented by [Ian Brennan](https://scholar.google.com.au/citations?user=_xql0O0AAAAJ&hl=en&oi=ao).  
 The original workflow for `pipesnake` was largely influenced by the phenomenal [`PHYLUCE`](https://phyluce.readthedocs.io/en/latest/). 
 
 ---
